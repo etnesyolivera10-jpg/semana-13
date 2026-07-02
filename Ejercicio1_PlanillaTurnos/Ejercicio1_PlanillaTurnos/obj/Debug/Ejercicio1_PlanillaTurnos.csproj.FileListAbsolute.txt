@@ -1,0 +1,9 @@
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.exe.config
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.exe
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.pdb
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.AssemblyReference.cache
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.Form1.resources
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.GenerateResource.cache
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.CoreCompileInputs.cache
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.exe
+C:\Users\etnes\OneDrive\Desktop\visual studio\semana13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.pdb
